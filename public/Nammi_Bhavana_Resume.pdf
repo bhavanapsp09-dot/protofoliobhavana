@@ -1,0 +1,103 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3055 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 48 755 Tm (NAMMI BHAVANA) Tj
+/F1 10.5 Tf
+1 0 0 1 48 731 Tm (Aspiring Data Analyst | Python Developer | Power BI Enthusiast) Tj
+/F1 9.5 Tf
+1 0 0 1 48 715 Tm (Visakhapatnam, Andhra Pradesh, India | +91-8179389183 | nammibhavana78@gmail.com) Tj
+/F1 9.5 Tf
+1 0 0 1 48 700 Tm (LinkedIn: https://linkedin.com/in/nammibhavana) Tj
+/F2 12 Tf
+1 0 0 1 48 677 Tm (CAREER SUMMARY) Tj
+/F1 9.5 Tf
+1 0 0 1 48 659 Tm (Aspiring Data Analyst and Information Technology graduate with a strong foundation in Python,) Tj
+/F1 9.5 Tf
+1 0 0 1 48 644 Tm (SQL, Excel, and Power BI. Hands-on experience in data cleaning, exploratory data analysis,) Tj
+/F1 9.5 Tf
+1 0 0 1 48 629 Tm (ETL processes, SQL database management, and interactive dashboard development.) Tj
+/F2 12 Tf
+1 0 0 1 48 606 Tm (TECHNICAL SKILLS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 588 Tm (Programming: Python, MySQL) Tj
+/F1 9.5 Tf
+1 0 0 1 48 573 Tm (Data Analytics: Pandas, NumPy, Data Cleaning, Exploratory Data Analysis, Statistical Analysis) Tj
+/F1 9.5 Tf
+1 0 0 1 48 558 Tm (Data Visualization: Power BI, Tableau, Matplotlib, Seaborn, Excel) Tj
+/F1 9.5 Tf
+1 0 0 1 48 543 Tm (Business Intelligence: KPI Reporting, Dashboard Development, Data Visualization) Tj
+/F2 12 Tf
+1 0 0 1 48 520 Tm (PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 48 502 Tm (1. Data Analysis Through Power BI - COVID-19 & Netflix Datasets) Tj
+/F1 9.5 Tf
+1 0 0 1 48 486 Tm (   Tools: Power BI, Data Cleaning, ETL, Data Visualization) Tj
+/F1 9.5 Tf
+1 0 0 1 48 471 Tm (   Performed end-to-end ETL operations and built interactive KPI, bar, pie, and line visuals.) Tj
+/F2 10 Tf
+1 0 0 1 48 456 Tm (2. Library Management System - SQL) Tj
+/F1 9.5 Tf
+1 0 0 1 48 440 Tm (   Tools: MySQL, SQL, Database Management) Tj
+/F1 9.5 Tf
+1 0 0 1 48 425 Tm (   Designed a normalized relational database using joins, subqueries, aggregates, and constraints.) Tj
+/F2 10 Tf
+1 0 0 1 48 410 Tm (3. Flipkart Laptop Web Scraping) Tj
+/F1 9.5 Tf
+1 0 0 1 48 394 Tm (   Tools: Python, BeautifulSoup, Requests, Pandas) Tj
+/F1 9.5 Tf
+1 0 0 1 48 379 Tm (   Scraped product names, prices, ratings, specs, and reviews for structured comparison.) Tj
+/F2 10 Tf
+1 0 0 1 48 364 Tm (4. Puducherry Election Results EDA - 2026) Tj
+/F1 9.5 Tf
+1 0 0 1 48 348 Tm (   Tools: Python, Pandas, Matplotlib) Tj
+/F1 9.5 Tf
+1 0 0 1 48 333 Tm (   Analyzed voting trends, winning margins, vote share, and party-wise seat performance.) Tj
+/F2 12 Tf
+1 0 0 1 48 310 Tm (EDUCATION) Tj
+/F1 9.5 Tf
+1 0 0 1 48 292 Tm (B.Tech - Information Technology | Vignans Institute of Engineering for Women, JNTU-GV \(2021-2025\) | CGPA: 7.18/10) Tj
+/F1 9.5 Tf
+1 0 0 1 48 277 Tm (Intermediate - MPC | Sri Chaitanya Junior College \(2019-2021\) | CGPA: 6.73/10) Tj
+/F1 9.5 Tf
+1 0 0 1 48 262 Tm (SSC - CBSE | Vignan Steel City Public School \(2018-2019\) | CGPA: 7.48/10) Tj
+/F2 12 Tf
+1 0 0 1 48 239 Tm (CERTIFICATIONS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 221 Tm (- Business Intelligence with Power BI - Hippo Cloud Technology Pvt. Ltd.) Tj
+/F1 9.5 Tf
+1 0 0 1 48 206 Tm (- Python Programming Foundation - Innomatics Research Labs) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3503
+%%EOF
